@@ -1,3 +1,5 @@
+package task11;
+
 public class Book implements Readable, Writable {
     @Override
     public void read() {

@@ -1,3 +1,5 @@
+package task07;
+
 public class Rectangle extends Shape {
     private final double length;
     private final double width;

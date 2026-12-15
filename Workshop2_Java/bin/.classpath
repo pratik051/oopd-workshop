@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="task01"/>
+	<classpathentry kind="src" path="task02"/>
+	<classpathentry kind="src" path="task03"/>
+	<classpathentry kind="src" path="task04"/>
+	<classpathentry kind="src" path="task05"/>
+	<classpathentry kind="src" path="task06"/>
+	<classpathentry kind="src" path="task07"/>
+	<classpathentry kind="src" path="task08"/>
+	<classpathentry kind="src" path="task09"/>
+	<classpathentry kind="src" path="task10"/>
+	<classpathentry kind="src" path="task11"/>
+	<classpathentry kind="src" path="task12"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

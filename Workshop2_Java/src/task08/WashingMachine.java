@@ -1,3 +1,5 @@
+package task08;
+
 public class WashingMachine extends Appliance {
     @Override
     public void operate() {

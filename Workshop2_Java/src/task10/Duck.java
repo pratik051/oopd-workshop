@@ -1,3 +1,5 @@
+package task10;
+
 public class Duck implements Swimable, Flyable {
     @Override
     public void swim() {

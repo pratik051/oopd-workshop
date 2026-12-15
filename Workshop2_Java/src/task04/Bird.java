@@ -1,3 +1,5 @@
+package task04;
+
 public class Bird implements Flyable {
     @Override
     public void fly() {
