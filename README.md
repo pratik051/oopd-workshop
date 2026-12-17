@@ -10,7 +10,7 @@ The main goal of this repository is to document my practical learning journey in
 |---|---|---|---|
 | Week 1 | Java Programming Fundamentals | Variables, Data Types, Operators, User Input, Classes & Objects | ✅ Completed |
 | Week 2 | Inheritance and Abstraction | Inheritance, Super, Abstract Classes, Interfaces | ✅ Completed |
-| Week 3 | Upcoming Workshop | To be updated | ⏳ Upcoming |
+| Week 3 | Encapsulation and Polymorphism | Encapsulation, Access Modifiers, Immutable Objects, Polymorphism, Static & Final, Upcasting & Downcasting | ✅ Completed |
 | Week 4 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 5 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 6 | Upcoming Workshop | To be updated | ⏳ Upcoming |
@@ -21,16 +21,18 @@ The main goal of this repository is to document my practical learning journey in
 | Week 11 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 12 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 
-**Current Progress: 2 / 12 Workshops Completed**
+**Current Progress: 3 / 12 Workshops Completed**
 
 ---
 
 ## 🟢 Week 1 – Java Programming Fundamentals
 
 ### About This Workshop
+
 The first workshop introduces the fundamentals of Java programming. It focuses on understanding Java syntax, variables, data types, mathematical operations, user input, and basic object-oriented programming.
 
 ### What I Learned
+
 - Displaying output using Java.
 - Declaring and using variables.
 - Working with primitive data types (`int`, `double`, `char`).
@@ -45,6 +47,7 @@ The first workshop introduces the fundamentals of Java programming. It focuses o
 - Overriding the `toString()` method.
 
 ### Practical Exercises
+
 The workshop contains 12 practical exercises:
 
 1. Printing a message using a variable.
@@ -61,14 +64,17 @@ The workshop contains 12 practical exercises:
 12. Creating a Rectangle class with a constructor and `toString()` method.
 
 ### Why This Workshop Matters
+
 These exercises establish the foundation for writing Java programs and understanding how classes, objects, variables, and methods work.
 
 ### Workshop Materials
+
 📄 [View Workshop 1 PDF](docs/workshops/Workshop-1.pdf)
 
 💻 **Source Code:** `workshop1/`
 
 ### Next Workshop
+
 Week 2 builds on these programming fundamentals by introducing inheritance, abstraction, and interfaces in Java.
 
 ---
@@ -76,6 +82,7 @@ Week 2 builds on these programming fundamentals by introducing inheritance, abst
 ## 🟢 Week 2 – Inheritance and Abstraction
 
 ### About This Workshop
+
 The second workshop focuses on important Object-Oriented Programming concepts, especially inheritance, abstraction, interfaces, and code reusability.
 
 ### What I Learned
@@ -106,6 +113,7 @@ The second workshop focuses on important Object-Oriented Programming concepts, e
 - Handling default method conflicts between interfaces.
 
 ### Practical Exercises
+
 The workshop contains 12 practical exercises covering:
 
 1. Single inheritance.
@@ -122,15 +130,102 @@ The workshop contains 12 practical exercises covering:
 12. Resolving default method conflicts.
 
 ### Why This Workshop Matters
+
 Inheritance and abstraction help developers write reusable, organized, and maintainable code. These concepts are essential for understanding real-world object-oriented software development.
 
 ### Workshop Materials
+
 📄 [View Workshop 2 PDF – Inheritance and Abstraction](docs/workshops/Workshop-2-Inheritance-and-Abstraction.pdf)
 
 💻 **Source Code:** `Workshop2_Java/`
 
 ### Next Workshop
-The next workshop will continue building on the Java and OOP concepts learned so far. The exact topic and practical exercises will be added when the next workshop is assigned.
+
+Week 3 introduces encapsulation, immutable objects, polymorphism, and type casting in Java.
+
+---
+
+## 🟢 Week 3 – Encapsulation and Polymorphism
+
+### About This Workshop
+
+The third workshop focuses on advanced Object-Oriented Programming concepts in Java. It covers encapsulation, access modifiers, immutable objects, polymorphism, static and final keywords, upcasting, and downcasting.
+
+The practical exercises use competitor-related classes to demonstrate how these concepts work in real Java programs.
+
+### What I Learned
+
+**1. Encapsulation and Access Modifiers**
+- Creating classes with private fields.
+- Using getters and setters to access private data.
+- Controlling access to class attributes.
+- Applying validation inside setter methods.
+- Preventing invalid competitor IDs and levels.
+
+**2. Immutable Objects**
+- Creating immutable classes.
+- Using `final` fields.
+- Initializing objects through constructors.
+- Understanding why immutable objects cannot be modified after creation.
+
+**3. Polymorphism**
+- Creating subclasses from a superclass.
+- Method overriding.
+- Runtime polymorphism.
+- Method overloading.
+- Implementing different `getOverallScore()` methods.
+- Understanding average and weighted average calculations.
+
+**4. Static and Final**
+- Using the `final` keyword with variables.
+- Making competitor IDs final.
+- Understanding final methods.
+- Preventing method overriding using `final`.
+
+**5. Upcasting and Downcasting**
+- Converting subclass references into superclass references.
+- Understanding runtime method execution.
+- Accessing parent and child class methods.
+- Downcasting superclass references into subclasses.
+- Using `instanceof` for safe type checking.
+- Handling `ClassCastException`.
+
+### Practical Exercises
+
+The workshop contains 14 practical exercises covering:
+
+1. Creating an `XXXCompetitor` class with private fields, getters, setters, and an overall score method.
+2. Adding validation to setters for competitor IDs and competition levels.
+3. Creating an immutable `Name` class using final fields and constructors.
+4. Creating Beginner, Intermediate, and Advanced competitor subclasses with overridden score methods.
+5. Demonstrating runtime polymorphism and method overloading.
+6. Making competitor IDs final and demonstrating that they cannot be changed.
+7. Creating a `CompetitionRules` class with a final method and understanding why it cannot be overridden.
+8. Demonstrating upcasting and understanding parent reference limitations.
+9. Creating `Competitor` and `ArcheryCompetitor` classes to demonstrate upcasting.
+10. Creating Archery, Esports, and Shooting competitors and storing them in an `ArrayList<Competitor>`.
+11. Demonstrating downcasting to access subclass-specific methods.
+12. Using `instanceof` to safely downcast multiple competitor types.
+13. Upcasting an `EsportsCompetitor` and safely downcasting it to access `getGamePlayed()`.
+14. Demonstrating and handling `ClassCastException` when attempting an invalid downcast.
+
+### Why This Workshop Matters
+
+Encapsulation helps protect data and maintain control over how objects are modified. Immutable objects improve data reliability, while polymorphism allows flexible and reusable code.
+
+Upcasting and downcasting help developers understand object relationships and runtime behavior in Java.
+
+These concepts are important for developing structured, maintainable, and scalable object-oriented applications.
+
+### Workshop Materials
+
+📄 [View Workshop 3 PDF – Encapsulation and Polymorphism](docs/workshops/OODP-Week-3-Workshop.pdf)
+
+💻 **Source Code:** `Workshop3_Java/`
+
+### Next Workshop
+
+Week 4 will continue building on the Java and Object-Oriented Programming concepts learned in the previous workshops. The exact topics and practical exercises will be added when the next workshop is assigned.
 
 ---
 
@@ -140,6 +235,7 @@ Workshop recordings will be organized here so visitors can follow the practical 
 
 - Week 1 – Java Programming Fundamentals: To be added.
 - Week 2 – Inheritance and Abstraction: To be added.
+- Week 3 – Encapsulation and Polymorphism: To be added.
 
 ---
 
@@ -163,10 +259,14 @@ oopd-workshop/
 ├── Workshop2_Java/
 │   └── Java source files
 │
+├── Workshop3_Java/
+│   └── Java source files
+│
 └── docs/
     └── workshops/
         ├── Workshop-1.pdf
-        └── Workshop-2-Inheritance-and-Abstraction.pdf
+        ├── Workshop-2-Inheritance-and-Abstraction.pdf
+        └── OODP-Week-3-Workshop.pdf
 ```
 
 ## 🎯 Learning Objectives
