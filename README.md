@@ -11,7 +11,7 @@ The main goal of this repository is to document my practical learning journey in
 | Week 1 | Java Programming Fundamentals | Variables, Data Types, Operators, User Input, Classes & Objects | ✅ Completed |
 | Week 2 | Inheritance and Abstraction | Inheritance, Super, Abstract Classes, Interfaces | ✅ Completed |
 | Week 3 | Encapsulation and Polymorphism | Encapsulation, Access Modifiers, Immutable Objects, Polymorphism, Static & Final, Upcasting & Downcasting | ✅ Completed |
-| Week 4 | Upcoming Workshop | To be updated | ⏳ Upcoming |
+| Week 4 | Exception Handling | Exceptions, Errors, Try-Catch, Finally, Throw, Throws, Custom Exceptions, File Handling | ✅ Completed |
 | Week 5 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 6 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 7 | Upcoming Workshop | To be updated | ⏳ Upcoming |
@@ -21,7 +21,7 @@ The main goal of this repository is to document my practical learning journey in
 | Week 11 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 | Week 12 | Upcoming Workshop | To be updated | ⏳ Upcoming |
 
-**Current Progress: 3 / 12 Workshops Completed**
+**Current Progress: 4 / 12 Workshops Completed (33.3%)**
 
 ---
 
@@ -63,19 +63,11 @@ The workshop contains 12 practical exercises:
 11. Creating a Book class and overriding `toString()`.
 12. Creating a Rectangle class with a constructor and `toString()` method.
 
-### Why This Workshop Matters
-
-These exercises establish the foundation for writing Java programs and understanding how classes, objects, variables, and methods work.
-
 ### Workshop Materials
 
 📄 [View Workshop 1 PDF](docs/workshops/Workshop-1.pdf)
 
 💻 **Source Code:** `workshop1/`
-
-### Next Workshop
-
-Week 2 builds on these programming fundamentals by introducing inheritance, abstraction, and interfaces in Java.
 
 ---
 
@@ -129,19 +121,11 @@ The workshop contains 12 practical exercises covering:
 11. Multiple inheritance using interfaces.
 12. Resolving default method conflicts.
 
-### Why This Workshop Matters
-
-Inheritance and abstraction help developers write reusable, organized, and maintainable code. These concepts are essential for understanding real-world object-oriented software development.
-
 ### Workshop Materials
 
 📄 [View Workshop 2 PDF – Inheritance and Abstraction](docs/workshops/Workshop-2-Inheritance-and-Abstraction.pdf)
 
 💻 **Source Code:** `Workshop2_Java/`
-
-### Next Workshop
-
-Week 3 introduces encapsulation, immutable objects, polymorphism, and type casting in Java.
 
 ---
 
@@ -209,23 +193,111 @@ The workshop contains 14 practical exercises covering:
 13. Upcasting an `EsportsCompetitor` and safely downcasting it to access `getGamePlayed()`.
 14. Demonstrating and handling `ClassCastException` when attempting an invalid downcast.
 
-### Why This Workshop Matters
-
-Encapsulation helps protect data and maintain control over how objects are modified. Immutable objects improve data reliability, while polymorphism allows flexible and reusable code.
-
-Upcasting and downcasting help developers understand object relationships and runtime behavior in Java.
-
-These concepts are important for developing structured, maintainable, and scalable object-oriented applications.
-
 ### Workshop Materials
 
 📄 [View Workshop 3 PDF – Encapsulation and Polymorphism](docs/workshops/OODP-Week-3-Workshop.pdf)
 
-💻 **Source Code:** `Workshop3_Java/`
+💻 **Source Code:** `Workshop3/`
 
-### Next Workshop
+---
 
-Week 4 will continue building on the Java and Object-Oriented Programming concepts learned in the previous workshops. The exact topics and practical exercises will be added when the next workshop is assigned.
+## 🟢 Week 4 – Exception Handling
+
+### About This Workshop
+
+The fourth workshop focuses on Exception Handling in Java. It introduces techniques for detecting, handling, and managing runtime problems to improve program reliability and prevent unexpected program termination.
+
+### What I Learned
+
+**1. Exception and Error**
+- Understanding the difference between Exception and Error.
+- Learning the Java Exception Hierarchy.
+- Understanding checked and unchecked exceptions.
+
+**2. Try-Catch and Multiple Exceptions**
+- Using `try` and `catch` blocks.
+- Handling `ArithmeticException`.
+- Handling `ArrayIndexOutOfBoundsException`.
+- Handling `NullPointerException`.
+- Using multiple catch blocks.
+- Implementing nested try-catch blocks.
+- Using multi-catch syntax.
+
+**3. Throw and Throws**
+- Using the `throw` keyword to manually throw exceptions.
+- Using the `throws` keyword to declare exceptions.
+- Understanding exception propagation.
+- Demonstrating exception rethrowing.
+- Understanding the difference between `throw` and `throws`.
+
+**4. Finally Block**
+- Using the `finally` block.
+- Understanding how finally executes after try-catch.
+- Demonstrating finally with return statements.
+- Closing resources using finally.
+
+**5. Custom Exceptions**
+- Creating custom exceptions.
+- Creating a custom checked exception.
+- Implementing `NegativeNumberException`.
+- Implementing `InvalidAgeException`.
+- Handling multiple custom exceptions.
+- Understanding exception chaining.
+
+**6. File Handling and Resources**
+- Reading files using Java.
+- Handling `FileNotFoundException`.
+- Using try-with-resources.
+- Automatically closing resources.
+- Handling file input and output errors.
+
+### Practical Exercises
+
+The workshop contains 25 practical exercises covering:
+
+1. Demonstrating the difference between Exception and Error.
+2. Handling ArithmeticException using try-catch.
+3. Showing the complete Exception Hierarchy.
+4. Handling multiple exception types in a single try block.
+5. Demonstrating checked and unchecked exceptions.
+6. Creating a custom exception for negative numbers.
+7. Using multiple catch blocks.
+8. Demonstrating nested try-catch blocks.
+9. Using the throw keyword.
+10. Using the throws keyword.
+11. Demonstrating the finally block.
+12. Showing finally execution with return statements.
+13. Demonstrating try-with-resources.
+14. Handling multiple exceptions using multi-catch.
+15. Demonstrating exception propagation.
+16. Demonstrating exception rethrowing.
+17. Creating a custom checked exception.
+18. Creating and handling InvalidAgeException.
+19. Handling user input errors gracefully.
+20. Demonstrating exception chaining.
+21. Closing resources using finally.
+22. Reading files and handling FileNotFoundException.
+23. Creating and handling multiple custom exceptions.
+24. Demonstrating program reliability using exception handling.
+25. Demonstrating the difference between throw and throws.
+
+### Why This Workshop Matters
+
+Exception handling is important for building reliable Java applications. It helps developers identify errors, handle unexpected situations, maintain program flow, and manage resources safely.
+
+Through these exercises, I gained practical experience with Java exception handling, custom exceptions, file handling, and error management.
+
+### Workshop Materials
+
+💻 **Source Code:** `Workshop4/src/workshop4/`
+
+📄 **Test File:** `Workshop4/test.txt`
+
+**Total Practical Exercises: 25 Java Programs (Q01–Q25)**
+
+**Development Environment:** Eclipse IDE
+
+**Status:** ✅ Completed
 
 ---
 
@@ -236,6 +308,7 @@ Workshop recordings will be organized here so visitors can follow the practical 
 - Week 1 – Java Programming Fundamentals: To be added.
 - Week 2 – Inheritance and Abstraction: To be added.
 - Week 3 – Encapsulation and Polymorphism: To be added.
+- Week 4 – Exception Handling: To be added.
 
 ---
 
@@ -245,6 +318,8 @@ Workshop recordings will be organized here so visitors can follow the practical 
 - **IDE:** Eclipse IDE
 - **Version Control:** Git & GitHub
 - **Core Concepts:** Object-Oriented Programming
+- **Exception Handling:** Java Exception API
+- **File Handling:** Java I/O
 
 ## 📁 Repository Structure
 
@@ -259,14 +334,25 @@ oopd-workshop/
 ├── Workshop2_Java/
 │   └── Java source files
 │
-├── Workshop3_Java/
+├── Workshop3/
 │   └── Java source files
+│
+├── Workshop4/
+│   ├── src/
+│   │   └── workshop4/
+│   │       ├── Q01_ExceptionVsError.java
+│   │       ├── Q02_ArithmeticException.java
+│   │       ├── ...
+│   │       └── Q25_ThrowVsThrows.java
+│   │
+│   └── test.txt
 │
 └── docs/
     └── workshops/
         ├── Workshop-1.pdf
         ├── Workshop-2-Inheritance-and-Abstraction.pdf
-        └── OODP-Week-3-Workshop.pdf
+        ├── OODP-Week-3-Workshop.pdf
+        └── Workshop-4-Exception-Handling.pdf
 ```
 
 ## 🎯 Learning Objectives
