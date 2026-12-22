@@ -289,6 +289,8 @@ Through these exercises, I gained practical experience with Java exception handl
 
 ### Workshop Materials
 
+📄 [View Workshop 4 PDF – Exception Handling](docs/workshops/Workshop-4-Exception-Handling.pdf)
+
 💻 **Source Code:** `Workshop4/src/workshop4/`
 
 📄 **Test File:** `Workshop4/test.txt`
